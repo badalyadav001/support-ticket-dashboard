@@ -26,7 +26,7 @@ Getting Started
 1. Clone the repository
 
 bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone (https://github.com/badalyadav001/support-ticket-dashboard)
 
 2. Navigate to the project
 
@@ -58,6 +58,4 @@ How to Test the Save Failure and Retry
 
 Note: The mock API simulates data in memory. Ticket changes and save-attempt tracking reset when the application is reloaded.
 
-AI Tool Usage
-
-ChatGPT was used to assist with project planning, implementation guidance, and reviewing the mock API failure/retry flow. I reviewed the code and manually tested ticket loading, status filtering, the intentional save failure, and successful retry behavior.
+Created By : Badal Yadav
